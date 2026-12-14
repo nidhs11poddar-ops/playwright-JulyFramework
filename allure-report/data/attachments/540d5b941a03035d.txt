@@ -1,0 +1,3 @@
+inside before each loop
+inside test 1
+inside after each loop

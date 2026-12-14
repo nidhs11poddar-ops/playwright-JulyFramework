@@ -1,0 +1,3 @@
+inside pqr fixture
+inside dashboard fixture
+Test data used to login is admin@email.com and admin@123
