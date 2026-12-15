@@ -19,6 +19,7 @@ test('login to application', async({page,loginPage,dashboardPage})=> {
    await dashboardPage.clickOnMenu();
     //await dashboardPage.clickOnSignOut();
     await dashboardPage.signOutButton.click();
+     console.log("end of test");
 
     //using method of signout line 19 and using locator and then click method line 20 , both approach works
    
